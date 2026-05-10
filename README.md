@@ -29,4 +29,4 @@ google-colab-project
 
 ## Usage Examples
 
-Refer to the `example_notebook.ipynb` for practical examples of how to use the functions defined in `src/utils.py`. The notebook includes code snippets and visualizations to illustrate the functionality of the utilities.
+Refer to the `example_notebook.ipynb` for practical examples of how to use the functions defined in `src/utils.py`. The notebook includes code snippets and visualizations to illustrate the functionality of the utilities.# google-colab-project
